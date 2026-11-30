@@ -32,8 +32,6 @@ collaborate on any of that, reach me on WeChat or open an issue on a repository 
 - **[dsh-mermaid-fence](https://github.com/XiaoBinGan/dsh-mermaid-fence)** - DeepSeek Harness Web GUI plugin: renders a settled `mermaid` fence as an SVG diagram, then hardens the rendered SVG so the output cannot fetch or execute.
 - **[DocMind](https://github.com/XiaoBinGan/DocMind)** - Reasoning-based document QA. Parses PDFs to Markdown, builds an index tree from the document structure, and lets the model navigate that tree instead of chasing vector similarity.
 - **[wsPlayer](https://github.com/tokamakz/wsPlayer)** [![GitHub stars](https://img.shields.io/github/stars/tokamakz/wsPlayer?style=flat&color=gold)](https://github.com/tokamakz/wsPlayer) - Built with colleagues: a low-latency WebSocket-fMP4 web player. H.264 plays through MSE; H.265 is decoded with WebAssembly FFmpeg and rendered through WebGL, which is how it plays in browsers without native HEVC support. The React component ships as `magic-videoplayer` ([source](https://github.com/XiaoBinGan/MagicPlayer)), with format detection and multi-player time sync.
-- **[gpu-calculator](https://github.com/XiaoBinGan/gpu-calculator)** - A single-page calculator for how large a model actually fits on a given card.
-- **[OpenWebUi_webSearch](https://github.com/XiaoBinGan/OpenWebUi_webSearch)** - An AI web-search backend for Open WebUI.
 - **[GB28181_SIP](https://github.com/XiaoBinGan/GB28181_SIP)** - A Go implementation of the GB28181 SIP stack for video surveillance.
 
 #### Contributing to
@@ -72,8 +70,6 @@ issue。中文、英文都可以。
 - **[dsh-mermaid-fence](https://github.com/XiaoBinGan/dsh-mermaid-fence)** - DeepSeek Harness Web GUI 插件：把**已定格**的 `mermaid` 围栏渲染成 SVG 图，再对渲染结果做一遍加固，让图里的内容既不能发起请求、也不能执行。
 - **[DocMind](https://github.com/XiaoBinGan/DocMind)** - 推理式文档问答。PDF 先解析成 Markdown，再按文档结构生成索引树，让模型自己去遍历这棵树，而不是靠向量相似度找片段。
 - **[wsPlayer](https://github.com/tokamakz/wsPlayer)** [![GitHub stars](https://img.shields.io/github/stars/tokamakz/wsPlayer?style=flat&color=gold)](https://github.com/tokamakz/wsPlayer) - 和同事一起做的低延时 WebSocket-fMP4 Web 播放器：H.264 走 MSE 播放，H.265 用 WebAssembly FFmpeg 解码、WebGL 渲染，解决浏览器不原生支持 H.265 的问题；React 组件发布为 `magic-videoplayer`（[源码](https://github.com/XiaoBinGan/MagicPlayer)），带视频格式识别与多播放器时间同步。
-- **[gpu-calculator](https://github.com/XiaoBinGan/gpu-calculator)** - 单页计算器：给定一张卡，模型到底放不放得下。
-- **[OpenWebUi_webSearch](https://github.com/XiaoBinGan/OpenWebUi_webSearch)** - 给 Open WebUI 用的 AI 联网搜索后端。
 - **[GB28181_SIP](https://github.com/XiaoBinGan/GB28181_SIP)** - Go 实现的 GB28181 SIP 协议栈，面向视频监控。
 
 #### 我在参与
