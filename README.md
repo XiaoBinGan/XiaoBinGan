@@ -12,15 +12,6 @@ I work in AI — an AI industry practitioner with twelve AI-related patents, ten
 invention patents. I write long-form technical notes in Chinese about large-model deployment, AI
 agents, AI infra and inference engines, and about what I find when I take an agent product apart.
 
-Most recently I've been working on local inference on consumer hardware: measuring it, deploying it,
-and fixing the failures that only show up on a real machine. I wrote community benchmark reports for
-[Strata](https://github.com/Niko1221/Strata) on an RTX 5090 — the same card shared with other
-workloads versus held exclusively — and opened the fixes those measurements turned up.
-
-Right now my commits concentrate in two places: [rust-anything](https://github.com/erkamyaman/rust-anything),
-where I sit second on the commit graph of 44 contributors behind the maintainer, and
-[REA](https://github.com/morluto/rea), the agentic reverse-engineering toolkit, where I am 9th of 440.
-
 My personal research is in local inference, agent tooling and benchmarking. If you would like to
 collaborate on any of that, reach me on WeChat or open an issue on a repository I've worked in.
 中文 / English both fine.
@@ -60,13 +51,6 @@ collaborate on any of that, reach me on WeChat or open an issue on a repository 
 
 人工智能行业从业者，拥有人工智能相关专利 12 篇，其中发明专利发布 10 篇。长期写中文长文，方向是大模型部署、
 AI Agent、AI Infra 与推理框架，也写把一个 Agent 产品拆开之后看到的真实问题。
-
-最近主要在做消费级硬件上的本地推理：测量它、部署它，然后修掉那些只在真机上才暴露的故障。我为
-[Strata](https://github.com/Niko1221/Strata) 写过 RTX 5090 的社区压测报告（同一张卡被别的任务占用，
-对比完全独占），也顺着这些测量结果提了对应修复。
-
-目前提交重心在 [rust-anything](https://github.com/erkamyaman/rust-anything)（44 位贡献者里排第 2，仅次于
-维护者）与 [REA](https://github.com/morluto/rea)（440 位贡献者里排第 9）。
 
 个人研究方向是本地推理、Agent 工具链和 benchmark。想在这几块合作，欢迎公众号留言，或者到我参与过的仓库开
 issue。中文、英文都可以。
