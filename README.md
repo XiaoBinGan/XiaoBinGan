@@ -20,6 +20,8 @@ collaborate on any of that, reach me on WeChat or open an issue on a repository 
 掘金 (Juejin): [吴佳浩 Alben](https://juejin.cn/user/2696441245481975) ·
 简书 (Jianshu): 吴佳浩 · WeChat 公众号: 全栈架构师笔记
 
+**Languages** — Python · Go · Rust · TypeScript · JavaScript · Java · HTML
+
 #### Building
 
 - **[OpenLog](https://github.com/XiaoBinGan/OpenLog)** [![release](https://img.shields.io/badge/release-v1.3.0-2ea043?style=flat)](https://github.com/XiaoBinGan/OpenLog/releases) - **Self-hosted observability for GPU fleets, Docker hosts and Kubernetes clusters — one Node process, one port, no cloud, no telemetry, no account.** System and GPU metrics, live log streams, container management, SSH hosts, and a **Prometheus-compatible time-series store built in** (scrape any `/metrics`, a PromQL subset with `rate()` / `sum by()` / `topk()` / `histogram_quantile()`, expression alerting with `for:` + grouping / inhibition / silences, tiered retention, `remote write` intake — put Grafana on `/api/v1/*`, or point Prometheus at OpenLog's own `/metrics`). On top of that sits an agent that reads the data and then acts on it: it locates the problem, reads the code, edits, verifies, and every write needs a confirmation and lands in an audit trail. **Kubernetes** is read-only by default and talks straight to the kube-apiserver — nothing installed on the nodes, no `kubectl` needed, mTLS or ServiceAccount token, as many clusters as you paste in.
@@ -59,6 +61,8 @@ issue。中文、英文都可以。
 **联系方式** —— CSDN：[吴佳浩 Alben](https://blog.csdn.net/weixin_43712047) ·
 掘金社区：[吴佳浩 Alben](https://juejin.cn/user/2696441245481975) ·
 简书：吴佳浩 · 微信公众号：全栈架构师笔记
+
+**语言** —— Python · Go · Rust · TypeScript · JavaScript · Java · HTML
 
 #### 我在做
 
